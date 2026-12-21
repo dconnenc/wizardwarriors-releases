@@ -1,6 +1,9 @@
 {
-  "version": "0.11.0",
-  "page": "https://github.com/dconnenc/wizardwarriors-releases/releases/tag/v0.11.0",
-  "notes": "Rebuilt bosses, a duel after each one, growing cards, Garnt the Mentor and the Large Megaphone.",
-  "min_online": "0.11.0"
+  "version": "0.11.1",
+  "page": "https://github.com/dconnenc/wizardwarriors-releases/releases/tag/v0.11.1",
+  "notes": "Rebuilt bosses, a duel after each one, growing cards, Garnt the Mentor and the Large Megaphone. The game now updates itself.",
+  "min_online": "0.11.1",
+  "zip": "https://github.com/dconnenc/wizardwarriors-releases/releases/download/v0.11.1/WizardWarriors-v0.11.1-Win64.zip",
+  "sha256": "a305a4304091e702e0c78205a3f84ee012f99b9cccf9f001374fae8e2c712c00",
+  "size": 537192164
 }
